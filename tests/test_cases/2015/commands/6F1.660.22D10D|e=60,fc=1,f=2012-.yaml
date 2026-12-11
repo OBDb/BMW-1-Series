@@ -12,3 +12,9 @@ test_cases:
   response: |-
     660F1100B62D10D0001
     660F121E78F0001E78F
+- expected_values:
+    1SERIES_ODO: 124884
+    1SERIES_ODO_ALT: 124884
+  response: |-
+    660F1100B62D10D0001
+    660F121E7D40001E7D4
